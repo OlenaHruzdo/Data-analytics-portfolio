@@ -71,7 +71,6 @@ Calculated fields: MRR, Paid Users (`COUNTD`), ARPPU, ARPPU Monthly, Churn Rate,
 * There was no data on advertising spend or customer acquisition cost (CAC), so LTV could not be compared with acquisition costs (for example LTV/CAC or payback period). LTV is therefore used only to compare segments and periods.
 * LT is estimated as `1 / churn rate` and LTV as `ARPPU (monthly) × LT`. Users who return after a break are counted as churned each time they leave, so LT and LTV are conservative (LTV of $158 is slightly below the all-time revenue per user of $165).
 * In the first month of data all users appear as new, and churn cannot be measured for the last month, so both months should be read with care.
-* One game generates 99.5% of revenue, so game-level comparisons are not informative. Small segments (for example English-speaking users, 8 users) are too small for conclusions.
 
 ## Tools
 
